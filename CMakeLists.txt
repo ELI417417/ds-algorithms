@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(ds-algorithms VERSION 1.0.0 LANGUAGES C)
+set(CMAKE_C_STANDARD 11)
+add_library(ds src/array/array.c src/sorting/quick_sort.c src/sorting/merge_sort.c src/searching/binary_search.c)
+add_executable(test_all tests/main.c tests/test_array.c tests/test_sorting.c)
+target_link_libraries(test_all ds)
